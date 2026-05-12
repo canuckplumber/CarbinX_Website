@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Bagoss Extended";
+  src: url("/brand/fonts/BagossExtended-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bagoss Extended";
+  src: url("/brand/fonts/BagossExtended-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wigrum";
+  src: url("/brand/fonts/wigrum-regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wigrum";
+  src: url("/brand/fonts/wigrum-italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wigrum";
+  src: url("/brand/fonts/wigrum-medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Wigrum";
+  src: url("/brand/fonts/wigrum-bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-ink: #0a0a14;
+  --color-ink-soft: #1d1d2b;
+  --color-paper: #ffffff;
+  --color-paper-soft: #f6f7fb;
+  --color-brand: #4d00fa;
+  --color-brand-soft: #96a4ff;
+  --color-brand-mist: #dee8ff;
+  --color-line: #e5e7f0;
+
+  --font-display: "Bagoss Extended", "Wigrum", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Wigrum", ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-brand);
+  color: #fff;
+}
